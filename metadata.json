@@ -1,0 +1,6 @@
+{
+  "name": "ভিআর প্লেয়ার",
+  "description": "দুই-লেন্স কার্ডবোর্ড-স্টাইল হেডসেটের জন্য একক ডিকোড ও দ্বৈত ভিডিও সিঙ্ক ভিআর ভিডিও প্লেয়ার",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

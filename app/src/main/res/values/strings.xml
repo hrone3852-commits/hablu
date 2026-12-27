@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ভিআর প্লেয়ার</string>
+    <string name="app_bar_title">ভিআর ভিডিও প্লেয়ার</string>
+    <string name="eye_left">বাম</string>
+    <string name="eye_right">ডান</string>
+    <string name="pick_video">ভিডিও বাছাই করুন</string>
+    <string name="pick_right_video">ডান চোখের ভিডিও</string>
+    <string name="change_video">ভিডিও পরিবর্তন</string>
+    <string name="dual_mode_label">আমার কাছে বাম-ডান চোখের আলাদা দুইটা ভিডিও আছে</string>
+    <string name="single_decode_badge">একক ডিকোড</string>
+    <string name="dual_sync_badge">দ্বৈত সিঙ্ক</string>
+    <string name="play">চালু করুন</string>
+    <string name="pause">থামান</string>
+    <string name="force_landscape">জোর করে ল্যান্ডস্কেপ</string>
+    <string name="exit_landscape">ল্যান্ডস্কেপ থেকে বের হন</string>
+    <string name="loop_label">লুপ</string>
+    <string name="vr_settings_title">ভিআর সেটিংস</string>
+    <string name="slider_zoom">সাইজ/জুম</string>
+    <string name="slider_ipd">চোখের দূরত্ব (IPD)</string>
+    <string name="slider_v_offset">উপর-নিচ</string>
+    <string name="vignette_label">লেন্স ভিনিয়েট মাস্ক</string>
+    <string name="swap_eyes">বাম-ডান অদলবদল</string>
+    <string name="reset">রিসেট</string>
+    <string name="empty_viewport_title">ভিডিও বাছাই করুন</string>
+    <string name="empty_viewport_hint">বাম ও ডান লেন্সে দেখতে ট্যাপ করুন</string>
+    <string name="seek_bar_desc">ভিডিও টাইমলাইন</string>
+    <string name="seek_back_desc">১০ সেকেন্ড পেছনে</string>
+    <string name="seek_forward_desc">১০ সেকেন্ড সামনে</string>
+    <string name="loading_video">ভিডিও লোড হচ্ছে…</string>
+    <string name="error_open_video">ভিডিও চালু করা যায়নি। অন্য ফাইল চেষ্টা করুন।</string>
+    <string name="error_dual_right_video">ডান চোখের ভিডিও লোড করা যায়নি।</string>
+    <string name="empty_art_desc">দ্বৈত ভিআর লেন্সের চিত্র</string>
+    <string name="status_playing">চলছে</string>
+    <string name="status_paused">বিরতি</string>
+    <string name="swapped_notice">বাম-ডান চোখ অদলবদল হয়েছে</string>
+</resources>
